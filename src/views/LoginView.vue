@@ -4,8 +4,7 @@ import { useRouter, RouterLink } from 'vue-router';
 import { useToast } from "vue-toastification";
 
 // Import the "BRAIN" (Note: the path is ../../../)
-import { ... } from '../../shared-assets/api.js';
-
+import { login } from '../../shared-assets/api.js';
 
 // Setup state and tools
 const email = ref('test@user.com'); // Pre-filled for testing
