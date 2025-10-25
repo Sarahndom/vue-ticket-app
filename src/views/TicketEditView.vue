@@ -1,7 +1,7 @@
 <script setup>
 import { ref, onMounted } from 'vue';
 import { useRouter, RouterLink, useRoute } from 'vue-router';
-import { getTicket, updateTicket } from '../../../shared-assets/api.js';
+import { getTicket, updateTicket } from '../../shared-assets/api.js';
 import { useToast } from "vue-toastification";
 import AppHeader from '../components/AppHeader.vue';
 

@@ -4,7 +4,8 @@ import { createRouter, createWebHistory } from 'vue-router'
 import { useToast } from "vue-toastification";
 
 // Import the "Brain"
-import { isLoggedIn } from '../../../shared-assets/api.js'
+import { isLoggedIn } from '../../shared-assets/api.js'
+
 
 // Import all your pages (we will create these next)
 import LandingView from '../views/LandingView.vue'

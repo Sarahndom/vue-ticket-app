@@ -16,7 +16,7 @@ import { RouterLink } from 'vue-router';
     </div>
 
     <img
-      src="../../../shared-assets/hero-wave.svg"
+      src="../../shared-assets/hero-wave.svg"
       alt=""
       class="hero-wave"
     />

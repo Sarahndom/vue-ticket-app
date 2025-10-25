@@ -1,6 +1,7 @@
 <script setup>
 import { RouterLink, useRouter } from 'vue-router';
-import { logout } from '../../../shared-assets/api.js';
+import { logout } from '../../shared-assets/api.js';
+
 
 const router = useRouter();
 

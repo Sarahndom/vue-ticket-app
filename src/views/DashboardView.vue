@@ -1,7 +1,8 @@
 <script setup>
 import { ref, onMounted } from 'vue';
 import { RouterLink } from 'vue-router';
-import { getTicketStats } from '../../../shared-assets/api.js';
+import { ... } from '../../shared-assets/api.js';
+
 
 // Import our shared header component
 import AppHeader from '../components/AppHeader.vue';

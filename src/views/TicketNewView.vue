@@ -1,7 +1,7 @@
 <script setup>
 import { ref } from 'vue';
 import { useRouter, RouterLink } from 'vue-router';
-import { createTicket } from '../../../shared-assets/api.js';
+import { createTicket } from '../../shared-assets/api.js';
 import { useToast } from "vue-toastification";
 import AppHeader from '../components/AppHeader.vue';
 

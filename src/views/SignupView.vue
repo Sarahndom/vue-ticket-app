@@ -2,7 +2,7 @@
 import { ref } from 'vue';
 import { useRouter, RouterLink } from 'vue-router';
 import { useToast } from "vue-toastification";
-import { signup } from '../../../shared-assets/api.js';
+import { signup } from '../../shared-assets/api.js';
 
 const email = ref('');
 const password = ref('');

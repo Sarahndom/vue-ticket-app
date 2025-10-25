@@ -5,7 +5,8 @@ import App from './App.vue'
 import router from './router'
 
 // Import the shared CSS file (THIS IS REQUIRED)
-import '../../shared-assets/styles.css'
+import '../shared-assets/styles.css'
+
 
 // Import Toastify CSS
 import "vue-toastification/dist/index.css";
